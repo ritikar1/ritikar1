@@ -7,7 +7,9 @@
 
 <br/>
 
-<img src="./assets/girl-coding.gif" width="400" alt="Girl coding animation" />
+<p align="center">
+  <img src="assets/girl-coding.gif" alt="Pixel art girl programming at night" width="500">
+</p>
 
 <br/><br/>
 
