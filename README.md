@@ -7,7 +7,7 @@
 
 <br/>
 
-<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="400" alt="Coding GIF" />
+<img src="./assets/girl-coding.gif" width="400" alt="Girl coding animation" />
 
 <br/><br/>
 
